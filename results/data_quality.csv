@@ -1,0 +1,10 @@
+check,severity,rows,status,description
+dup_sets,error,0,PASS,duplicate set numbers in staging
+negative_num_parts,warn,3,WARN,sets reporting num_parts = -1 in the source (stored as NULL)
+parts_missing_from_catalogue,warn,17,WARN,parts used in inventories but absent from parts.csv (kept as placeholders)
+sets_with_multiple_inventories,warn,8,WARN,sets with more than one inventory version (latest used)
+inventories_without_parts,warn,957,WARN,inventories that list no parts (mostly sets made only of other sets)
+sets_reporting_zero_parts,warn,473,WARN,"sets whose num_parts is 0 (books, gear, bundles)"
+num_parts_mismatch,warn,50,WARN,sets where reported num_parts differs from the non-spare pieces in their inventory
+fact_rows_lost,error,0,PASS,inventory rows of latest inventories that did not reach the fact table
+orphan_themes,error,0,PASS,sets whose theme is missing from the flattened hierarchy

@@ -1,0 +1,17 @@
+staging rows: colors=135, themes=614, sets=11,673, part_categories=57, parts=25,993, inventories=11,681, inventory_parts=580,251, inventory_sets=2,846
+DQ PASS      0  dup_sets
+DQ WARN      3  negative_num_parts
+DQ WARN     17  parts_missing_from_catalogue
+DQ WARN      8  sets_with_multiple_inventories
+DQ WARN    957  inventories_without_parts
+DQ WARN    473  sets_reporting_zero_parts
+DQ WARN     50  num_parts_mismatch
+DQ PASS      0  fact_rows_lost
+DQ PASS      0  orphan_themes
+exported results/exclusive_parts_method_check.csv
+exported results/set_size_by_year.csv
+exported results/palette_by_year.csv
+exported results/exclusive_parts_by_theme.csv
+exported results/top_colors_by_pieces.csv
+exported results/warehouse_summary.csv
+done in 109.4s
